@@ -1,0 +1,190 @@
+Eyebrow text (small, uppercase, subtle gray/accent color):
+AI-POWERED VOICE TECHNOLOGY
+Main Heading (large, bold, primary color):
+Next-Gen Voice Intelligence
+Subheading (medium weight, clear & compelling):
+Recover lost revenue from missed calls, no-shows, and after-hours drop-offs with AI voice agents that work 24/7.
+
+
+Services 
+
+
+Industries 
+
+Healthcare 
+Here's the updated version:
+
+**Missed Call**
+- AI voice agents answer every call instantly, ensuring zero missed opportunities while your staff focuses on in-office patients
+
+**No-Shows**
+- Reduce missed appointments by up to 80% with automated SMS,Email and voice call reminders sent at optimal times
+
+**After Hour Losses**
+- Convert after-hours calls into booked appointments instead of losing patients to competitors who answer first
+
+**Patient Reactivation**
+- Re-engage inactive patients with personalized outreach for overdue checkups, screenings, and follow-up care
+
+**Insurance**
+- Streamline verification and eligibility checks with automated callbacks for missing insurance information
+
+**Billing**
+- Reduce outstanding balances with courteous payment reminders and flexible payment plan coordination
+
+**Documentation**
+- Ensure complete patient records with automated follow-ups for missing forms, consent documents, and medical history
+
+---
+Finance 
+
+Loan Qualification - Capture and qualify loan or investment inquiries instantly, even after hours
+Payment Reminders - Automated courtesy reminders for upcoming payments and due dates
+Fraud Alerts - Immediate callback service for suspicious activity notifications requiring verification
+
+************
+
+Recruitment
+
+Candidate Screening - Initial phone screens and availability checks for potential candidates
+Interview Scheduling – AI auto-books time with recruiters.
+Interview Confirmations - Automated reminders and confirmations to reduce candidate no-shows
+
+
+*************
+Home Services (HVAC, Plumbing, Roofing)
+
+Missed calls - AI voice agents answer every call instantly, ensuring no emergency service request goes unanswered while your team is out on jobs
+Appointment Scheduling - Book service calls and provide arrival time windows automatically
+Follow-up & Estimates - Automated callbacks for quote requests and post-service satisfaction checks
+Seasonal Reminders - Proactive outreach for maintenance appointments and seasonal tune-ups
+
+ *******************
+
+
+
+Insurance – 
+
+Instant Coverage & Eligibility Checks - Patients get immediate answers on what their plan covers—no waiting, no drop-offs.
+Claims Status & Updates
+Patients can ask about claim progress, payouts, or issues and get fast, accurate replies.
+Quote Follow-ups - Instant callback to leads requesting quotes, capturing opportunities before they shop competitors
+Policy Renewal Reminders - Automated outreach before policy expiration to ensure continuous coverage and prevent lapses
+
+************************
+
+
+Real Estate
+
+Property Inquiry Management - Answer availability, price, and tour details instantly.
+Lead Qualification – Gather budget, timeline, location, financing status.
+Showing Coordination - Schedule property viewings and send confirmation reminders to prospects
+
+
+
+
+Beauty & Wellness (Salons, Spas)
+
+
+**Missed Calls**
+- AI voice agents answer every call instantly, ensuring no booking opportunity is lost while your staff focuses on clients in chairs
+No-Show Reduction - SMS,EMail and call reminders to minimize missed appointments and lost revenue
+Membership Renewals - Automated reminders for package expiration and membership renewal offers
+Appointment Booking - 24/7 booking system for haircuts, massages, and beauty treatments
+
+
+++++++++++++
+
+Services
+
+1.Missed Call 
+
+Instantly answers every incoming call so no customer is ever lost.
+
+Books appointments, collects details, and routes urgent calls.
+
+Reduces front-desk workload by handling 70–90% of routine calls.
+
+2.No-Show
+
+
+Automated reminders and confirmations cut no-shows dramatically .
+Reduce No shows by 80% with automated follow ups through SMS , Email and voice.
+AI follows up missed appointments and reschedules them instantly.
+
+3.After-Hours Triage
+
+Handles all calls when the business is closed — nights, weekends, holidays.
+
+Converts late-night shoppers into next-day appointments.
+
+Ensures 24/7 availability without hiring extra staff.
+
+4.Reactivation 
+
+Automatically reaches out to inactive patients/Clients/Leads with personalized calls.
+
+Warms up cold leads and brings them back into the booking pipeline.
+
+Fills your schedule by reviving dormant revenue opportunities.
+
+5. Lead Qualification
+
+AI instantly qualifies callers by collecting key details (needs, budget, timeline).
+
+Filters out low-quality leads and routes only ready buyers to your team.
+
+Speeds up response time, increasing conversions and booked appointments.
+
+6. 24/7 Customer Service
+
+Answers every question instantly — services, pricing, hours, insurance, FAQs.
+
+Provides consistent, accurate information without long wait times.
+
+Improves customer satisfaction while reducing front-desk workload.
+
+
+
+
+
+- Four pages 
+Home , Industries , Services , Contact .
+
+In the Home page show industries with only one or two word like [Finance - Loan Qualification,Payment Reminders , Fraud alerts] 
+Give more.... at the end to  direct into corresponding industry page. 
+In the Home page show Services woth details.... at bottom and divert into cooresponidng page 
+
+In the home page Give integration partners as Eleven Labs , OpenAI , Deepgram , Twilio ,Livekit and Pipekat.
+
+Next give trusted by 
+Funded Next , Riverside spine and physical therapy , Kyle Parkway Dentistry , Ascensia AI , Westington Dental and More ,,,, 
+
+At last , Give Linked in Contact Page .
+
+In the home page Give a Book call link Button . 
+
+Next "Get an Audit" button
+
+Create a modern website background with animated sound waves.
+The waves should be smooth, flowing, and futuristic, similar to digital audio waveforms.
+Use light, semi-transparent blue and cyan lines over a dark navy gradient.
+The animation should be gentle, looping, and subtle, not distracting—like sound frequency waves moving horizontally.
+Style: clean, minimal, tech, AI-themed.
+The sound waves must look 3D, glowing, and soft, blending into the page.
+Make sure the animation is lightweight and works on all devices.
+Add CSS animation using <canvas> or SVG paths with opacity around 20%–40% for a transparent effect.”
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
